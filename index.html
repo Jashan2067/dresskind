@@ -3,10 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BCM Basant City - Smart Closet</title>
+    <title>BCM Basant City - Dresskind</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+ <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-storage.js"></script>
 <body>
     <!-- Hero Section -->
     <div class="hero-section">
@@ -15,7 +18,7 @@
                 <i class="fas fa-graduation-cap"></i>
                 <span>BCM Basant City</span>
             </div>
-            <h1 class="hero-title" data-testid="hero-title">Smart Closet</h1>
+            <h1 class="hero-title" data-testid="hero-title">DressKind</h1>
             <p class="hero-subtitle" data-testid="hero-subtitle">
                 Buy, sell, or donate school uniforms within our community
             </p>
@@ -188,5 +191,28 @@
     <div id="toast" class="toast"></div>
 
     <script src="script.js"></script>
+    <script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyCANxB-6fJrvi2dG2kAQcsA1dbKy9M0SBA",
+    authDomain: "dresskind-f2b2f.firebaseapp.com",
+    projectId: "dresskind-f2b2f",
+    storageBucket: "dresskind-f2b2f.firebasestorage.app",
+    messagingSenderId: "145019475146",
+    appId: "1:145019475146:web:67363bbc7af00aa351d033",
+    measurementId: "G-HTQPT3BTV7"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
 </body>
 </html>

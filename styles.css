@@ -204,7 +204,6 @@ body {
   box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
 }
 
-/* Uniforms Grid */
 .uniforms-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
@@ -353,7 +352,6 @@ body {
   font-weight: 500;
 }
 
-/* Upload Card */
 .upload-card {
   background: white;
   border-radius: 12px;
